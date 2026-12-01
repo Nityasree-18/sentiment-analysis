@@ -103,7 +103,7 @@ Rating    : ⭐⭐⭐⭐⭐ (5/5)
 
 ## Author
 
-CSE Student
+G.Nitya Sree
 
 ## Project Type
 
